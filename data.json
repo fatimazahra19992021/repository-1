@@ -1,0 +1,63 @@
+{"intents": [
+    {"tag": "greeting",
+     "patterns": ["Bonjour", "Est-ce que quelqu'un est là?", "Salut", "Bonne journée"],
+     "responses": ["Bonjour", "Bonjour, comment pourrais-je vous aider?"],
+     "context": [""]
+     
+    },
+    {"tag": "goodbye",
+     "patterns": ["Au revoir", "A plus tard", "C'est bien de discuter avec vous", "A la prochaine fois"],
+     "responses": ["A bientot!", "Bonne journee", "Au revoir revenez bientot!"],
+     "context": [""]
+     
+    },
+    {"tag": "thanks",
+     "patterns": ["Merci", "Je te remercie", "C'est utile", "Bien, merci", "Merci de ton aide"],
+     "responses": ["Heureux de pouvoir vous aider!", "A tout moment!", "Avec plaisir"],
+     "context": [""]
+     
+    },
+    {"tag": "noanswer",
+     "patterns": ["hhhh"],
+     "responses": ["Desole je n'ai pas pu vous comprendre", "S'il vous plait donnez-moi plus d'informations", "Pas sur que je comprenne"],
+     "context": [""]
+     
+    },
+    {"tag": "options",
+     "patterns": ["Comment pourrais-tu m'aider?", "Que peux-tu faire?", "Quel  aide apportes-tu?", "Comment peut-tu être utile?", "Quel soutien est offert?"],
+     "responses": ["Je peux vous guider dans la resolution des problemes informatiques", "En vous offrant un soutien pour la resolution des problemes informatiques"],
+     "context": [""]
+    
+    },
+    {
+        "tag": "Problème de lenteur",
+        "patterns": [ "Mon ordinpiateur devient lent", "Je trouve un problème de lenteur concernant ma machine", "Il y a une lenteur au niveau du fonctionnement de ma machine"],
+        "responses": ["Redemarrer l'ordinateur : Souvent, un simple redemarrage peut resoudre de nombreux problemes de performance.\nFermer les applications inutilisees : Fermez les programmes et les onglets du navigateur dont vous n'avez pas besoin.\nNettoyer le disque dur : Utilisez l'outil de nettoyage de disque integre a votre systeme d'exploitation (par exemple Nettoyage de disque sur Windows)."],
+        "context": [""]
+      }, 
+
+    {"tag": "Problèmes de sécurité",
+     "patterns": ["Je doute de la  présence d'un virus attaquant mon système?", "Je doute de la présence d'une attaque de phishing "],
+     "responses": ["Executer un scan antivirus : Lancez un scan complet avec votre logiciel antivirus.\nDeconnecter d'Internet : Si vous suspectez une infection, deconnectez l'ordinateur d'Internet pour limiter la propagation.\nModifier les mots de passe : Changez immediatement les mots de passe de vos comptes en ligne en utilisant un appareil securise."],
+     "context": [""]
+    },
+
+    {"tag": "Emails non reçus ou retardés",
+     "patterns": [" Les emails importants n'arrivent pas", "Les emails importants arrivent avec un retard significatif ", "Je n'arrive pas à recevoir des e-mails importants"],
+     "responses": ["Verifier les parametres de spam : Assurez-vous que les emails attendus ne sont pas marques comme spam ou places dans des dossiers indesirables.\nControler les serveurs de messagerie : Verifiez les parametres et l'etat des serveurs de messagerie pour detecter des problemes de performance ou des erreurs de configuration.\nMise a jour des listes blanches et noires : Ajoutez les adresses des expediteurs fiables a la liste blanche et assurez-vous que les listes noires ne bloquent pas les emails importants."],
+     "context": [""]
+    },
+
+
+    {"tag": "Mot de passe oublié",
+     "patterns": [" J'ai oublié le mot de passe pour accéder à ma boite de messagerie " ],
+     "responses": [ "Si vous avez oublie le mot de passe de votre boite de messagerie, voici les etapes generales que vous pouvez suivre pour recuperer l'acces :\nAccedez a la page de connexion de votre fournisseur de messagerie.\nRecherchez un lien ou un bouton indiquant Mot de passe oublie ou une option similaire. Cliquez dessus.\nVous serez dirige vers une page de recuperation de compte ou de reinitialisation du mot de passe. Vous devrez probablement fournir des informations supplementaires pour verifier votre identite, telles que votre adresse e-mail de recuperation, votre numero de telephone associe au compte ou des reponses a des questions de securite.\nSuivez les instructions specifiques fournies par votre fournisseur de messagerie pour reinitialiser votre mot de passe.\nUne fois que vous avez reinitialise votre mot de passe, vous devriez pouvoir acceder a nouveau a votre boite de messagerie en utilisant le nouveau mot de passe."],
+     "context": [""]
+    },
+
+    {"tag": "Problèmes complexes",
+     "patterns": ["Dans le cadre de développement d'un projet j2ee, je trouve un problème avec ma servlet"],
+     "responses": [ "Je ne peux pas vous aider dans la resolution de ce probleme, veuillez appeler le numero <a href=\"tel: +212697678482\">+212697678482</a>."],
+     "context": [""]
+    }
+]}
